@@ -34,6 +34,19 @@ npm test            # vitest: App Check, CORS, errors, rate limit, no body loggi
 npx tsc --noEmit
 ```
 
+## Logos
+
+The logos the Stutastic Planner shows (its 20 universities) follow one standard:
+the university's emblem only, without its name beside it, trimmed and centred on
+a 256×256 transparent PNG with 6% padding. Text that is part of a seal, such as
+a ring around it, stays. The app draws each one on a white rounded tile, so a
+dark emblem reads in dark mode too.
+
+UUM and APU were JPEGs; their old `.jpg` paths redirect to the PNGs
+(`public/_redirects`), so installed apps follow on. `ump.png` holds the current
+UMPSA shield. The other logos in `public/logos` are not used by the Planner and
+were left as they were.
+
 ## Merging upstream
 
 ```sh

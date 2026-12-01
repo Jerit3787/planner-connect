@@ -1,0 +1,4 @@
+# Standardised as transparent PNGs (2026-12). Old links, such as those in
+# installed apps, follow on to the new files.
+/logos/uum.jpg /logos/uum.png 301
+/logos/apu.jpg /logos/apu.png 301

@@ -107,7 +107,7 @@
     "name": "Universiti Utara Malaysia",
     "shortName": "UUM",
     "contributors": [],
-    "logoUri": "/logos/uum.jpg"
+    "logoUri": "/logos/uum.png"
   },
   {
     "id": "unimas",
@@ -327,7 +327,7 @@
       "url": "/institution/apu",
       "requiresPassword": false
     },
-    "logoUri": "/logos/apu.jpg"
+    "logoUri": "/logos/apu.png"
   },
   {
     "id": "tar-umt",

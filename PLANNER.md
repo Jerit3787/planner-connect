@@ -36,15 +36,43 @@ npx tsc --noEmit
 
 ## Logos
 
-The logos the Stutastic Planner shows (its 20 universities) follow one standard:
-the university's emblem only, without its name beside it, trimmed and centred on
-a 256×256 transparent PNG with 6% padding. Text that is part of a seal, such as
-a ring around it, stays. The app draws each one on a white rounded tile, so a
-dark emblem reads in dark mode too.
+The logos the Stutastic Planner shows (its 20 universities) follow each
+university's own logo guideline, checked in December 2026. Most of them say the
+emblem must not be separated from the university's name, so the file is the
+official lockup, not the emblem alone. The artwork comes from the university's
+own downloads or guideline documents and is not redrawn or recoloured: it is
+only trimmed and centred on a 512×512 transparent PNG with 5% padding. The app
+draws each one on a white rounded tile, so a dark logo reads in dark mode too.
+
+| Logo | Variant | Why |
+|---|---|---|
+| um | vertical logo, crest with "UNIVERSITI MALAYA" | Identiti Korporat UM: the name may not be separated from the crest; vertical where horizontal does not fit |
+| usm | official USM logo set (vertical) | usm.my corporate resources download |
+| ukm | official logo | ukm.my/pkk downloads |
+| upm | crest (its letters are part of it) | no guideline found |
+| utm | logo with the name typeface | "should always be used together" |
+| uitm | Logo A (crest, Jawi and name) | Manual Imej & Identiti Korporat 2012 |
+| iium | emblem | its visual identity guide lets logo and logotype stand apart (not re-read: server unreachable) |
+| iic | official brandmark | no guideline found |
+| uum | emblem, acronym and name | the logo is those three elements |
+| unimas | official logo ("UNIMAS"), not the seal | the seal is restricted to transcripts and the like |
+| ums | official site logo | no guideline found |
+| upsi | crest with logotype | "cannot stand alone without this logotype" |
+| usim | option 2 (dome with "USIM") | one of the three approved options |
+| umt | symbol with "UMT" | the logo is both elements |
+| ump | official UMPSA logo | brand.umpsa.edu.my |
+| unisza | official compact logo | UniSZA logo pack |
+| uthm | logo with the name | "Logo Universiti" includes the name |
+| umk | main (vertical) logo | logo and name may not be used separately |
+| apu | full logo from its SVG | no guideline found |
+| unikl | primary logo | the seal alone is shown as incorrect use |
+
+Most of these universities say third parties need written permission to use
+their logo; that is the Planner owner's decision, not settled here.
 
 UUM and APU were JPEGs; their old `.jpg` paths redirect to the PNGs
 (`public/_redirects`), so installed apps follow on. `ump.png` holds the current
-UMPSA shield. The other logos in `public/logos` are not used by the Planner and
+UMPSA logo. The other logos in `public/logos` are not used by the Planner and
 were left as they were.
 
 ## Merging upstream
